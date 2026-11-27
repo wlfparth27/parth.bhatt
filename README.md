@@ -1,27 +1,31 @@
-# Parth Bhatt — Portfolio
+# Parth Bhatt — Interactive Portfolio
 
-A responsive, single-file portfolio for Parth Bhatt with an editorial × interactive design direction and a blue, white, gold, and crimson palette.
+A static portfolio with an editorial blue/white/gold/crimson visual language, an atmospheric 3D hero, project detail modals, chapter-style navigation, and a tiny pixel-art sleeping Doberman.
 
-## Live preview / deployment
+## Navigation and interactions
 
-This is a static website. Import this repository into Vercel and deploy with the default settings—no build command or framework preset is required. The root `index.html` is the entry point.
+- Use the **MENU** index to switch between chapters instead of moving through one long page.
+- Press **1–9** to jump between chapters.
+- Press **Ctrl/Cmd + K** or **/** for the command palette.
+- Select a project to open its case file.
+- The hero sculpture reacts subtly to pointer movement.
+- Hover over the Doberman in the lower-right corner.
 
-## Highlights
+## Portrait images
 
-- Editorial typography and atmospheric blue/crimson lighting
-- Animated abstract monogram / orb
-- Selected projects: Avaran, ACE, Vacio., and SIH Wearable
-- Clickable project detail modals
-- Skills, credentials, experience, and journey sections
-- Command palette (`Ctrl/Cmd + K` or `/`)
-- Responsive layout and reduced-motion support
-- GitHub, LinkedIn, Instagram, and email links
+Instagram did not make the account's image files accessible to the connected browser, so no photos have been copied or substituted. The page contains two ready-to-use portrait frames that will display the files when added:
 
-## Review before publishing
+- `assets/portraits/parth-01.jpg`
+- `assets/portraits/parth-02.jpg`
 
-- Add a current resume link if you want a resume download action.
-- Verify project descriptions and statuses are current.
-- Add direct project/demo links when they are public.
-- Update any profile links that change.
+Use images you own and portrait crops for best results.
 
-PassGuard and ParAly are intentionally excluded from this portfolio.
+## Hobbies
+
+The **Hobbies / Off-screen** chapter is intentionally a placeholder until Parth supplies the interests to include.
+
+PassGuard and ParAly are intentionally excluded.
+
+## Deploy
+
+The site is static. Import this repository into Vercel with the root `index.html` as the entry point; no build step is required.
