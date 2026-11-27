@@ -1,8 +1,8 @@
 # Portrait assets
 
-Place your selected Instagram photos here using these names:
+These are the two portraits supplied for the portfolio:
 
-- `parth-01.jpg`
-- `parth-02.jpg`
+- `parth-01.webp` — front-facing portrait
+- `parth-02.webp` — mirror portrait
 
-The homepage automatically loads them into the two portrait frames. Use image files you own and portrait-oriented crops.
+The homepage loads them into the two editorial photo frames in the hero. Replace either file to update the photos.

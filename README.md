@@ -13,10 +13,10 @@ A static portfolio rebuilt as an editorial **digital archive**. It uses a dark i
 
 ## Portraits
 
-The Instagram profile could not be fetched by the connected browser, so no images have been downloaded or substituted. Two local photo frames are ready to use:
+The Instagram profile could not be fetched by the connected browser, so no images have been downloaded or substituted. Your two uploaded photos have been added as optimized local WebP assets and placed into the hero composition:
 
-- `assets/portraits/parth-01.jpg`
-- `assets/portraits/parth-02.jpg`
+- `assets/portraits/parth-01.webp`
+- `assets/portraits/parth-02.webp`
 
 Add your own selected photos with those exact filenames. The page will load them automatically; until then, it displays intentional monogram artwork.
 
