@@ -1,8 +1,7 @@
-# Portrait assets
+# Portrait and mascot assets
 
-These are the two portraits supplied for the portfolio:
+- `parth-01.webp` — supplied front-facing portrait
+- `parth-02.webp` — supplied mirror portrait
+- `../dobie.webp` — supplied sleeping Doberman illustration, with its white background removed and optimized for the floating corner sticker.
 
-- `parth-01.webp` — front-facing portrait
-- `parth-02.webp` — mirror portrait
-
-The homepage loads them into the two editorial photo frames in the hero. Replace either file to update the photos.
+Replace these files to update the media without changing the page code.

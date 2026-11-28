@@ -1,6 +1,6 @@
 # Parth Bhatt — Interactive Portfolio
 
-A static portfolio rebuilt as an editorial **digital archive**. It uses a dark ink palette, warm paper typography, restrained blue/crimson accents, gold details, a custom CSS 3D glass sculpture, interactive chapter navigation, project case files, and a small sleeping pixel-art Doberman.
+A static portfolio rebuilt as an editorial **digital archive**. It uses a dark ink palette, warm paper typography, restrained blue/crimson accents, gold details, a custom CSS 3D glass sculpture, interactive chapter navigation, project case files, and your supplied sleeping Doberman illustration floating in the lower-right corner.
 
 ## Experience
 
@@ -8,7 +8,7 @@ A static portfolio rebuilt as an editorial **digital archive**. It uses a dark i
 - **Project case files:** Select Avaran, ACE, Vacio., or the SIH Wearable to update the project detail panel. Use the left/right arrow keys while viewing Selected Work.
 - **Command palette:** Press `Ctrl/Cmd + K` or `/` to jump between chapters.
 - **Interactive hero:** The glass sculpture responds subtly to pointer movement.
-- **Pixel Doberman:** A small native-resolution sprite floats in the bottom-right corner.
+- **Doberman:** Your supplied illustration is used as a transparent, optimized WebP sticker that gently floats in the bottom-right corner.
 - Responsive layout and reduced-motion support.
 
 ## Portraits
