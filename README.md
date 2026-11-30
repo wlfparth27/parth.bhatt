@@ -1,31 +1,30 @@
 # Parth Bhatt — Interactive Portfolio
 
-A static portfolio rebuilt as an editorial **digital archive**. It uses a dark ink palette, warm paper typography, restrained blue/crimson accents, gold details, a custom CSS 3D glass sculpture, interactive chapter navigation, project case files, and your supplied sleeping Doberman illustration floating in the lower-right corner.
+A static portfolio reimagined as an **interactive editorial playground**. The visual language combines oversized typography, cobalt and crimson color fields, warm gold details, personal photography, and a live 3D orbital sculpture.
 
 ## Experience
 
-- **Six chapter views:** Introduction, Selected Work, Profile, Credentials, Off-screen, and Contact. The interface switches chapters rather than presenting one long scrolling page.
-- **Project case files:** Select Avaran, ACE, Vacio., or the SIH Wearable to update the project detail panel. Use the left/right arrow keys while viewing Selected Work.
-- **Command palette:** Press `Ctrl/Cmd + K` or `/` to jump between chapters.
-- **Interactive hero:** The glass sculpture responds subtly to pointer movement.
-- **Doberman:** Your supplied illustration is used as a transparent, optimized WebP sticker that gently floats in the bottom-right corner.
-- Responsive layout and reduced-motion support.
+- Six distinct views: Home, Work, About, Credentials, Off-screen, and Contact. Navigation switches between chapters instead of taking visitors through one long page.
+- A pointer-reactive 3D wireframe sculpture in the homepage hero, drawn on canvas without a 3D framework.
+- Two personal photos layered into the hero composition.
+- Four project cards open detailed case-file modals.
+- A command palette opens with `Ctrl/Cmd + K` or `/`.
+- Number keys `1–6` switch chapters; left/right arrows cycle project case files while on the Work chapter.
+- The supplied Doberman illustration floats in the lower-right corner.
+- Responsive mobile navigation, reduced-motion support, and touch-friendly controls.
 
-## Portraits
+## Assets
 
-The Instagram profile could not be fetched by the connected browser, so no images have been downloaded or substituted. Your two uploaded photos have been added as optimized local WebP assets and placed into the hero composition:
+- `assets/portraits/parth-01.webp` — portrait photo.
+- `assets/portraits/parth-02.webp` — motorcycle photo.
+- `assets/dobie.webp` — supplied Doberman illustration with transparent background.
 
-- `assets/portraits/parth-01.webp`
-- `assets/portraits/parth-02.webp`
+## Content
 
-Add your own selected photos with those exact filenames. The page will load them automatically; until then, it displays intentional monogram artwork.
+Featured work: Avaran, ACE, Vacio., and the SIH Wearable prototype. PassGuard and ParAly are intentionally excluded.
 
-## Hobbies
-
-The **Off-screen** chapter is intentionally a placeholder. Add hobbies and interests when Parth supplies the details.
+The Off-screen chapter is a placeholder until Parth supplies the hobbies and interests to include.
 
 ## Deployment
 
-This is a static site. Import the repository into Vercel using the root directory and no build step; `index.html` is the entry point.
-
-PassGuard and ParAly are intentionally excluded from the portfolio.
+Static site; no build step is required. Import the repository into Vercel and use the repository root.
